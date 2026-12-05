@@ -33,6 +33,6 @@ const server = createServer(async (request, response) => {
 }).listen(port, '127.0.0.1', () => console.log(`Dev server: http://127.0.0.1:${port}`));
 
 watch(root, { recursive: true }, (_event, filename) => {
-  if (filename && (filename.includes('node_modules') || filename.startsWith('.git'))) return;
+  if (filename && (filename.includes('node_modules') || filename.startsWith('.git') || filename.startsWith('screenshots/') || filename.startsWith('test-results/'))) return;
   for (const client of clients) client.write('data: reload\n\n');
 });
