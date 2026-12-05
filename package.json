@@ -1,0 +1,10 @@
+{
+  "name": "financial-risk-uat-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local development environment for a synthetic financial risk UAT validation workbench proof of concept.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "check": "node --check scripts/dev-server.mjs"
+  }
+}
