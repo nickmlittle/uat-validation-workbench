@@ -1,1 +1,0 @@
-This is the final architectural discovery exercise before solution design and implementation. Converge on a recommended architecture rather than presenting an extensive catalogue of alternatives. Clearly identify unresolved decisions, assumptions and risks that genuinely require further investigation. Prioritise a pragmatic solution that can deliver immediate value during UAT.
